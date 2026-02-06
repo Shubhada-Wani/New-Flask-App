@@ -1,0 +1,14 @@
+ <head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+ </head>
+{% if error %}
+<p style="color:red; text-align:center;">{{ error }}</p>
+{% endif %}
+
+<form method="post">
+    <h2>Register</h2>
+    <input name="username" placeholder="Username" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <button>Create Account</button>
+</form>

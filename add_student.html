@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student</title>
+</head>
+<body>
+    <h2>Add New Student</h2>
+
+    <form action="/add-student" method="POST">
+        
+        <div>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter name" required>
+        </div>
+
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="email@example.com" required>
+        </div>
+
+        <div>
+            <label for="course">Course Name:</label>
+            <input type="text" id="course" name="course" placeholder="e.g. Computer Science" required>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <button type="submit">Save Student</button>
+            <a href="/students">Back to List</a>
+        </div>
+
+    </form>
+</body>
+</html>
